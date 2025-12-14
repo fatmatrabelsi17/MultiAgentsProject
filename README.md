@@ -75,8 +75,4 @@ Le système est composé de quatre couches principales :
 │   └── CentralServerAgent.java
 ├── database/
 │   └── schema.sql
-├── captures/
-│   └── screenshots/
-├── report/
-│   └── rapport.tex
 └── README.md
